@@ -2087,17 +2087,17 @@
       "firstSeen": "2026-12-22"
     },
     {
-      "id": "linkareer-5e1b58693a",
+      "id": "linkareer-d09689d154",
       "cat": "대외활동",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "[지오다노] 2027 GIO CREW 모집",
-      "host": "주식회사 지오다노",
-      "start": "2026-12-09",
-      "end": "2026-12-31",
-      "url": "https://linkareer.com/activity/370485",
+      "title": "신세계백화점 커뮤니티 대학생 서포터즈 7기 모집 (~1/3)",
+      "host": "(주)신세계",
+      "start": "2026-12-23",
+      "end": "2027-01-03",
+      "url": "https://linkareer.com/activity/372828",
       "trust": "caution",
       "grades": [
         1,
@@ -2111,7 +2111,7 @@
       "source": "linkareer",
       "bioScore": 0.0,
       "bioWhy": "-",
-      "firstSeen": "2026-12-24"
+      "firstSeen": "2026-12-26"
     },
     {
       "id": "linkareer-a9934ab532",
@@ -2176,8 +2176,8 @@
       "always": false,
       "title": "공모전 모음｜대학생·청소년·일반인 공모전",
       "host": "주최 정보 없음",
-      "start": "2026-12-24",
-      "end": "2027-01-24",
+      "start": "2026-12-11",
+      "end": "2027-01-10",
       "url": "https://www.thinkyou.co.kr/contest/2026.asp",
       "trust": "caution",
       "grades": [
@@ -2193,6 +2193,33 @@
       "bioScore": 0.0,
       "bioWhy": "-",
       "firstSeen": "2026-11-18"
+    },
+    {
+      "id": "thinkyou-66d9579ffe",
+      "cat": "공모전",
+      "kind": "apply",
+      "isBio": false,
+      "essential": false,
+      "always": false,
+      "title": "2027 제6회 전국 장애·非장애 대학(원)생 창업경진대회",
+      "host": "한경국립대학교, 충북대학교, 부산대학교 · 접수기간 2",
+      "start": "2026-12-11",
+      "end": "2027-01-10",
+      "url": "https://www.thinkyou.co.kr/contest/68727/?page=1&pagesize=45&serstatus=&serdivision=&serfield=&sertarget=&serprizeMoney=&seritem=0&searchstr=",
+      "trust": "verified",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        "휴학"
+      ],
+      "tags": [],
+      "note": "씽유 공고 원문",
+      "source": "thinkyou",
+      "bioScore": 0.0,
+      "bioWhy": "-",
+      "firstSeen": "2026-12-26"
     },
     {
       "id": "thinkyou-7be6b85d70",
@@ -2843,33 +2870,6 @@
       "firstSeen": "2026-12-19"
     },
     {
-      "id": "thinkyou-b73e77c348",
-      "cat": "공모전",
-      "kind": "apply",
-      "isBio": false,
-      "essential": false,
-      "always": false,
-      "title": "부산국제단편영화제 오퍼레이션 '키노' 16기 참가자 모집",
-      "host": "부산국제단편영화제 · 접수기간 2026-12-10 ~",
-      "start": "2026-12-10",
-      "end": "2026-12-27",
-      "url": "https://www.thinkyou.co.kr/contest/68637/?page=1&pagesize=45&serstatus=&serdivision=&serfield=&sertarget=&serprizeMoney=&seritem=0&searchstr=",
-      "trust": "verified",
-      "grades": [
-        1,
-        2,
-        3,
-        4,
-        "휴학"
-      ],
-      "tags": [],
-      "note": "씽유 공고 원문",
-      "source": "thinkyou",
-      "bioScore": 0.0,
-      "bioWhy": "-",
-      "firstSeen": "2026-12-19"
-    },
-    {
       "id": "wevity-86d38fc86c",
       "cat": "공모전",
       "kind": "apply",
@@ -2924,17 +2924,17 @@
       "firstSeen": "2026-12-24"
     },
     {
-      "id": "wevity-eed18bf7bb",
+      "id": "wevity-965a6f0279",
       "cat": "공모전",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "창업천재를 찾습니다. 3억원의 주인공이 되세요",
-      "host": "창업천재단 주식회사",
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588",
+      "title": "한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전",
+      "host": "한국벤처투자 / 한국벤처투자",
+      "start": "2026-12-02",
+      "end": "2026-12-29",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112682",
       "trust": "verified",
       "grades": [
         1,
@@ -2948,7 +2948,7 @@
       "source": "wevity",
       "bioScore": 0.0,
       "bioWhy": "-",
-      "firstSeen": "2026-12-18"
+      "firstSeen": "2026-12-08"
     },
     {
       "id": "wevity-9e31f8e3d5",
@@ -2978,17 +2978,17 @@
       "firstSeen": "2026-12-21"
     },
     {
-      "id": "wevity-965a6f0279",
+      "id": "wevity-eed18bf7bb",
       "cat": "공모전",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전",
-      "host": "한국벤처투자 / 한국벤처투자",
-      "start": "2026-12-02",
-      "end": "2026-12-29",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112682",
+      "title": "창업천재를 찾습니다. 3억원의 주인공이 되세요",
+      "host": "창업천재단 주식회사",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588",
       "trust": "verified",
       "grades": [
         1,
@@ -3002,7 +3002,7 @@
       "source": "wevity",
       "bioScore": 0.0,
       "bioWhy": "-",
-      "firstSeen": "2026-12-08"
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "wevity-8b302d10bb",
@@ -3248,18 +3248,18 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "wevity-667282ce94",
+      "id": "wevity-861de5c2f2",
       "cat": "공모전",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "6주만에 책쓰기 프로젝트 60기 모집 (2027 신년 작가 모집)",
-      "host": "글ego",
-      "start": "2026-12-17",
-      "end": "2027-01-04",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113089",
-      "trust": "caution",
+      "title": "제4회 현대문학x미래엔 청소년문학상 공모전",
+      "host": "현대문학, 미래엔",
+      "start": "2026-06-01",
+      "end": "2027-01-31",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=109996",
+      "trust": "verified",
       "grades": [
         1,
         2,
@@ -3272,7 +3272,34 @@
       "source": "wevity",
       "bioScore": 0.0,
       "bioWhy": "-",
-      "firstSeen": "2026-12-25"
+      "firstSeen": "2026-11-18"
+    },
+    {
+      "id": "wevity-9410b6a0ae",
+      "cat": "공모전",
+      "kind": "apply",
+      "isBio": false,
+      "essential": false,
+      "always": false,
+      "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전",
+      "host": "밝은성모안과의원",
+      "start": "2026-11-09",
+      "end": "2027-01-22",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112262",
+      "trust": "verified",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        "휴학"
+      ],
+      "tags": [],
+      "note": "위비티 공고 원문",
+      "source": "wevity",
+      "bioScore": 0.0,
+      "bioWhy": "-",
+      "firstSeen": "2026-12-21"
     },
     {
       "id": "wevity-4d9e0d194b",
@@ -3329,18 +3356,18 @@
       "firstSeen": "2026-12-10"
     },
     {
-      "id": "wevity-9410b6a0ae",
+      "id": "wevity-667282ce94",
       "cat": "공모전",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전",
-      "host": "밝은성모안과의원",
-      "start": "2026-11-09",
-      "end": "2027-01-22",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112262",
-      "trust": "verified",
+      "title": "6주만에 책쓰기 프로젝트 60기 모집 (2027 신년 작가 모집)",
+      "host": "글ego",
+      "start": "2026-12-17",
+      "end": "2027-01-04",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113089",
+      "trust": "caution",
       "grades": [
         1,
         2,
@@ -3353,7 +3380,7 @@
       "source": "wevity",
       "bioScore": 0.0,
       "bioWhy": "-",
-      "firstSeen": "2026-12-21"
+      "firstSeen": "2026-12-25"
     },
     {
       "id": "wevity-9e4c35b0cd",
@@ -3381,33 +3408,6 @@
       "bioScore": 0.0,
       "bioWhy": "-",
       "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "wevity-861de5c2f2",
-      "cat": "공모전",
-      "kind": "apply",
-      "isBio": false,
-      "essential": false,
-      "always": false,
-      "title": "제4회 현대문학x미래엔 청소년문학상 공모전",
-      "host": "현대문학, 미래엔",
-      "start": "2026-06-01",
-      "end": "2027-01-31",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=109996",
-      "trust": "verified",
-      "grades": [
-        1,
-        2,
-        3,
-        4,
-        "휴학"
-      ],
-      "tags": [],
-      "note": "위비티 공고 원문",
-      "source": "wevity",
-      "bioScore": 0.0,
-      "bioWhy": "-",
-      "firstSeen": "2026-11-18"
     }
   ],
   "certs": [
@@ -3657,7 +3657,7 @@
       ]
     }
   },
-  "updatedAt": "2026-12-25T07:42:17+09:00",
+  "updatedAt": "2026-12-26T07:41:18+09:00",
   "sources": {
     "linkareer": {
       "status": "ok",
