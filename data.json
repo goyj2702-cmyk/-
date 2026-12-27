@@ -1898,17 +1898,17 @@
       "firstSeen": "2026-12-04"
     },
     {
-      "id": "linkareer-165d79f724",
+      "id": "linkareer-eccbb5d8b1",
       "cat": "대외활동",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "NH농협은행 대학생 봉사단 N돌핀 15기 모집",
-      "host": "농협은행 주식회사",
-      "start": "2026-12-14",
-      "end": "2027-01-03",
-      "url": "https://linkareer.com/activity/370545",
+      "title": "[UNIQLO] GLOBAL MANAGEMENT PROGRAM 2027",
+      "host": "에프알엘코리아 주식회사",
+      "start": "2026-11-16",
+      "end": "2027-02-28",
+      "url": "https://linkareer.com/activity/366959",
       "trust": "caution",
       "grades": [
         1,
@@ -1922,7 +1922,7 @@
       "source": "linkareer",
       "bioScore": 0.0,
       "bioWhy": "-",
-      "firstSeen": "2026-12-22"
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "linkareer-0802a968f3",
@@ -1979,18 +1979,18 @@
       "firstSeen": "2026-12-07"
     },
     {
-      "id": "linkareer-0f22c4dc45",
-      "cat": "대외활동",
+      "id": "linkareer-f11137cd2a",
+      "cat": "교육",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "[키움증권] 대학생 앰버서더 1기 모집",
-      "host": "키움증권(주)",
-      "start": "2026-12-21",
-      "end": "2027-01-10",
-      "url": "https://linkareer.com/activity/372164",
-      "trust": "caution",
+      "title": "제123회 NEW 대학생 기업경영 체험스쿨 참가자 모집",
+      "host": "DB그룹 인재개발원",
+      "start": "2026-12-14",
+      "end": "2027-01-13",
+      "url": "https://linkareer.com/activity/370970",
+      "trust": "verified",
       "grades": [
         1,
         2,
@@ -2003,7 +2003,7 @@
       "source": "linkareer",
       "bioScore": 0.0,
       "bioWhy": "-",
-      "firstSeen": "2026-12-22"
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "linkareer-230fdcf328",
@@ -2033,17 +2033,17 @@
       "firstSeen": "2026-12-27"
     },
     {
-      "id": "linkareer-64f323f6d6",
-      "cat": "대외활동",
+      "id": "linkareer-3ac37389ce",
+      "cat": "교육",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "나를 브랜딩 하라! 팀 화이트 32기 모집 (~12/27)",
-      "host": "한국소비자포럼",
-      "start": "2026-12-14",
-      "end": "2026-12-27",
-      "url": "https://linkareer.com/activity/360076",
+      "title": "미래에셋금융서비스 MVP금융스쿨 Winter과정 모집(~12/31)",
+      "host": "미래에셋금융서비스 주식회사",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "url": "https://linkareer.com/activity/367861",
       "trust": "caution",
       "grades": [
         1,
@@ -2057,21 +2057,48 @@
       "source": "linkareer",
       "bioScore": 0.0,
       "bioWhy": "-",
-      "firstSeen": "2026-12-25"
+      "firstSeen": "2026-12-28"
     },
     {
-      "id": "linkareer-ef45344403",
+      "id": "linkareer-5e1b58693a",
       "cat": "대외활동",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "[기획예산처 복권위원회] 제20기 행복공감봉사단 모집 안내 (~27/01/03)",
-      "host": "기획예산처 복권위원회",
+      "title": "[지오다노] 2027 GIO CREW 모집",
+      "host": "주식회사 지오다노",
+      "start": "2026-12-09",
+      "end": "2026-12-31",
+      "url": "https://linkareer.com/activity/370485",
+      "trust": "caution",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        "휴학"
+      ],
+      "tags": [],
+      "note": "링커리어 공고 원문",
+      "source": "linkareer",
+      "bioScore": 0.0,
+      "bioWhy": "-",
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "linkareer-6ddb4fc03d",
+      "cat": "대외활동",
+      "kind": "apply",
+      "isBio": false,
+      "essential": false,
+      "always": false,
+      "title": "[ 2027 MONSTER ENERGY KOREA C.A.T RECRUITMENT ]",
+      "host": "몬스터에너지코리아",
       "start": "2026-12-21",
-      "end": "2027-01-03",
-      "url": "https://linkareer.com/activity/372506",
-      "trust": "verified",
+      "end": "2027-01-04",
+      "url": "https://linkareer.com/activity/372593",
+      "trust": "caution",
       "grades": [
         1,
         2,
@@ -2084,20 +2111,20 @@
       "source": "linkareer",
       "bioScore": 0.0,
       "bioWhy": "-",
-      "firstSeen": "2026-12-22"
+      "firstSeen": "2026-12-28"
     },
     {
-      "id": "linkareer-3dfa41d57e",
+      "id": "linkareer-eb3d580849",
       "cat": "대외활동",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "[초록우산] 제5기 초록우산 대학생 멤버십 \"온(ON):초록\" 참가자 모집",
-      "host": "사회복지법인 어린이재단",
-      "start": "2026-12-11",
-      "end": "2026-12-27",
-      "url": "https://linkareer.com/activity/370934",
+      "title": "DB김준기문화재단 장학생 드림리더 4기 모집",
+      "host": "DB김준기문화재단",
+      "start": "2026-12-14",
+      "end": "2027-01-07",
+      "url": "https://linkareer.com/activity/371045",
       "trust": "verified",
       "grades": [
         1,
@@ -2111,7 +2138,7 @@
       "source": "linkareer",
       "bioScore": 0.0,
       "bioWhy": "-",
-      "firstSeen": "2026-12-27"
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "linkareer-a9934ab532",
@@ -2141,33 +2168,6 @@
       "firstSeen": "2026-12-23"
     },
     {
-      "id": "linkareer-afff0da1b3",
-      "cat": "교육",
-      "kind": "apply",
-      "isBio": false,
-      "essential": false,
-      "always": false,
-      "title": "[타임금융교육원] 금융실무과정 106기 (~12/26 마감)",
-      "host": "타임금융교육원",
-      "start": "2026-12-18",
-      "end": "2026-12-26",
-      "url": "https://linkareer.com/activity/372245",
-      "trust": "verified",
-      "grades": [
-        1,
-        2,
-        3,
-        4,
-        "휴학"
-      ],
-      "tags": [],
-      "note": "링커리어 공고 원문",
-      "source": "linkareer",
-      "bioScore": 0.0,
-      "bioWhy": "-",
-      "firstSeen": "2026-12-22"
-    },
-    {
       "id": "thinkyou-497ee566f7",
       "cat": "공모전",
       "kind": "apply",
@@ -2193,6 +2193,33 @@
       "bioScore": 0.0,
       "bioWhy": "-",
       "firstSeen": "2026-11-18"
+    },
+    {
+      "id": "thinkyou-1c558b159d",
+      "cat": "공모전",
+      "kind": "apply",
+      "isBio": false,
+      "essential": false,
+      "always": false,
+      "title": "제1회 AI 문해력 경진대회",
+      "host": "국제AI실무자격검정원(IAPQB) · 접수기간 2027",
+      "start": "2027-01-04",
+      "end": "2027-01-31",
+      "url": "https://www.thinkyou.co.kr/contest/68731/?page=1&pagesize=45&serstatus=&serdivision=&serfield=&sertarget=&serprizeMoney=&seritem=0&searchstr=",
+      "trust": "verified",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        "휴학"
+      ],
+      "tags": [],
+      "note": "씽유 공고 원문",
+      "source": "thinkyou",
+      "bioScore": 0.0,
+      "bioWhy": "-",
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "thinkyou-66d9579ffe",
@@ -2233,33 +2260,6 @@
       "start": "2026-12-24",
       "end": "2027-01-24",
       "url": "https://www.thinkyou.co.kr/contest/68726/?page=1&pagesize=45&serstatus=&serdivision=&serfield=&sertarget=&serprizeMoney=&seritem=0&searchstr=",
-      "trust": "caution",
-      "grades": [
-        1,
-        2,
-        3,
-        4,
-        "휴학"
-      ],
-      "tags": [],
-      "note": "씽유 공고 원문",
-      "source": "thinkyou",
-      "bioScore": 0.0,
-      "bioWhy": "-",
-      "firstSeen": "2026-12-25"
-    },
-    {
-      "id": "thinkyou-abd65615c1",
-      "cat": "공모전",
-      "kind": "apply",
-      "isBio": false,
-      "essential": false,
-      "always": false,
-      "title": "또봉이통닭 AI 굿즈 인스타그램 공모전",
-      "host": "또봉이통닭 · 접수기간 2026-12-21 ~ 2026",
-      "start": "2026-12-21",
-      "end": "2026-12-27",
-      "url": "https://www.thinkyou.co.kr/contest/68725/?page=1&pagesize=45&serstatus=&serdivision=&serfield=&sertarget=&serprizeMoney=&seritem=0&searchstr=",
       "trust": "caution",
       "grades": [
         1,
@@ -2654,33 +2654,6 @@
       "firstSeen": "2026-12-23"
     },
     {
-      "id": "thinkyou-c9bc05b4c1",
-      "cat": "공모전",
-      "kind": "apply",
-      "isBio": false,
-      "essential": false,
-      "always": false,
-      "title": "<미라, 봉인된 신비> 온느뮤지엄 서포터즈 모집",
-      "host": "온느뮤지엄 · 접수기간 2026-12-19 ~ 2026",
-      "start": "2026-12-19",
-      "end": "2026-12-27",
-      "url": "https://www.thinkyou.co.kr/contest/68676/?page=1&pagesize=45&serstatus=&serdivision=&serfield=&sertarget=&serprizeMoney=&seritem=0&searchstr=",
-      "trust": "caution",
-      "grades": [
-        1,
-        2,
-        3,
-        4,
-        "휴학"
-      ],
-      "tags": [],
-      "note": "씽유 공고 원문",
-      "source": "thinkyou",
-      "bioScore": 0.0,
-      "bioWhy": "-",
-      "firstSeen": "2026-12-23"
-    },
-    {
       "id": "thinkyou-3576e100d5",
       "cat": "공모전",
       "kind": "apply",
@@ -2870,6 +2843,60 @@
       "firstSeen": "2026-12-19"
     },
     {
+      "id": "thinkyou-7d27b7c2c4",
+      "cat": "공모전",
+      "kind": "apply",
+      "isBio": false,
+      "essential": false,
+      "always": false,
+      "title": "프뢰벨 창립 50주년 기념 가족사랑 공모전",
+      "host": "프뢰벨 · 접수기간 2026-12-14 ~ 2027-0",
+      "start": "2026-12-14",
+      "end": "2027-01-03",
+      "url": "https://www.thinkyou.co.kr/contest/68635/?page=1&pagesize=45&serstatus=&serdivision=&serfield=&sertarget=&serprizeMoney=&seritem=0&searchstr=",
+      "trust": "caution",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        "휴학"
+      ],
+      "tags": [],
+      "note": "씽유 공고 원문",
+      "source": "thinkyou",
+      "bioScore": 0.0,
+      "bioWhy": "-",
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "wevity-eed18bf7bb",
+      "cat": "공모전",
+      "kind": "apply",
+      "isBio": false,
+      "essential": false,
+      "always": false,
+      "title": "창업천재를 찾습니다. 3억원의 주인공이 되세요",
+      "host": "창업천재단 주식회사",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588",
+      "trust": "verified",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        "휴학"
+      ],
+      "tags": [],
+      "note": "위비티 공고 원문",
+      "source": "wevity",
+      "bioScore": 0.0,
+      "bioWhy": "-",
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "wevity-86d38fc86c",
       "cat": "공모전",
       "kind": "apply",
@@ -2897,18 +2924,18 @@
       "firstSeen": "2026-11-18"
     },
     {
-      "id": "wevity-8b302d10bb",
+      "id": "wevity-965a6f0279",
       "cat": "공모전",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "뉴테이크 AI 영상 공모전",
-      "host": "뉴테이크 / ㈜스튜디오프리윌루전(AI-Kive)",
-      "start": "2026-12-07",
-      "end": "2027-01-05",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112589",
-      "trust": "caution",
+      "title": "한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전",
+      "host": "한국벤처투자 / 한국벤처투자",
+      "start": "2026-12-02",
+      "end": "2026-12-29",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112682",
+      "trust": "verified",
       "grades": [
         1,
         2,
@@ -2921,7 +2948,7 @@
       "source": "wevity",
       "bioScore": 0.0,
       "bioWhy": "-",
-      "firstSeen": "2026-11-27"
+      "firstSeen": "2026-12-08"
     },
     {
       "id": "wevity-9e31f8e3d5",
@@ -2978,18 +3005,18 @@
       "firstSeen": "2026-12-24"
     },
     {
-      "id": "wevity-965a6f0279",
+      "id": "wevity-8b302d10bb",
       "cat": "공모전",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전",
-      "host": "한국벤처투자 / 한국벤처투자",
-      "start": "2026-12-02",
-      "end": "2026-12-29",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112682",
-      "trust": "verified",
+      "title": "뉴테이크 AI 영상 공모전",
+      "host": "뉴테이크 / ㈜스튜디오프리윌루전(AI-Kive)",
+      "start": "2026-12-07",
+      "end": "2027-01-05",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112589",
+      "trust": "caution",
       "grades": [
         1,
         2,
@@ -3002,34 +3029,7 @@
       "source": "wevity",
       "bioScore": 0.0,
       "bioWhy": "-",
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "wevity-eed18bf7bb",
-      "cat": "공모전",
-      "kind": "apply",
-      "isBio": false,
-      "essential": false,
-      "always": false,
-      "title": "창업천재를 찾습니다. 3억원의 주인공이 되세요",
-      "host": "창업천재단 주식회사",
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588",
-      "trust": "verified",
-      "grades": [
-        1,
-        2,
-        3,
-        4,
-        "휴학"
-      ],
-      "tags": [],
-      "note": "위비티 공고 원문",
-      "source": "wevity",
-      "bioScore": 0.0,
-      "bioWhy": "-",
-      "firstSeen": "2026-12-18"
+      "firstSeen": "2026-11-27"
     },
     {
       "id": "wevity-ac4545bb35",
@@ -3248,17 +3248,17 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "wevity-9e4c35b0cd",
+      "id": "wevity-4d9e0d194b",
       "cat": "공모전",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "제1회 ALONA 웹소설 공모전",
-      "host": "알로나",
-      "start": "2026-11-16",
-      "end": "2027-01-10",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112240",
+      "title": "2026 미미홈 꾸미기 콘테스트 (미미홈꾸)",
+      "host": "(주)미미월드",
+      "start": "2026-11-01",
+      "end": "2027-01-31",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112034",
       "trust": "caution",
       "grades": [
         1,
@@ -3272,34 +3272,7 @@
       "source": "wevity",
       "bioScore": 0.0,
       "bioWhy": "-",
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "wevity-9410b6a0ae",
-      "cat": "공모전",
-      "kind": "apply",
-      "isBio": false,
-      "essential": false,
-      "always": false,
-      "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전",
-      "host": "밝은성모안과의원",
-      "start": "2026-11-09",
-      "end": "2027-01-22",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112262",
-      "trust": "verified",
-      "grades": [
-        1,
-        2,
-        3,
-        4,
-        "휴학"
-      ],
-      "tags": [],
-      "note": "위비티 공고 원문",
-      "source": "wevity",
-      "bioScore": 0.0,
-      "bioWhy": "-",
-      "firstSeen": "2026-12-21"
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "wevity-667282ce94",
@@ -3329,6 +3302,60 @@
       "firstSeen": "2026-12-25"
     },
     {
+      "id": "wevity-44604b2113",
+      "cat": "공모전",
+      "kind": "apply",
+      "isBio": false,
+      "essential": false,
+      "always": false,
+      "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!",
+      "host": "모두출판",
+      "start": "2026-12-08",
+      "end": "2027-01-04",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112768",
+      "trust": "caution",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        "휴학"
+      ],
+      "tags": [],
+      "note": "위비티 공고 원문",
+      "source": "wevity",
+      "bioScore": 0.0,
+      "bioWhy": "-",
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "wevity-9e4c35b0cd",
+      "cat": "공모전",
+      "kind": "apply",
+      "isBio": false,
+      "essential": false,
+      "always": false,
+      "title": "제1회 ALONA 웹소설 공모전",
+      "host": "알로나",
+      "start": "2026-11-16",
+      "end": "2027-01-10",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112240",
+      "trust": "caution",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        "휴학"
+      ],
+      "tags": [],
+      "note": "위비티 공고 원문",
+      "source": "wevity",
+      "bioScore": 0.0,
+      "bioWhy": "-",
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "wevity-861de5c2f2",
       "cat": "공모전",
       "kind": "apply",
@@ -3356,18 +3383,18 @@
       "firstSeen": "2026-11-18"
     },
     {
-      "id": "wevity-4d9e0d194b",
+      "id": "wevity-9410b6a0ae",
       "cat": "공모전",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "2026 미미홈 꾸미기 콘테스트 (미미홈꾸)",
-      "host": "(주)미미월드",
-      "start": "2026-11-01",
-      "end": "2027-01-31",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112034",
-      "trust": "caution",
+      "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전",
+      "host": "밝은성모안과의원",
+      "start": "2026-11-09",
+      "end": "2027-01-22",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112262",
+      "trust": "verified",
       "grades": [
         1,
         2,
@@ -3380,34 +3407,7 @@
       "source": "wevity",
       "bioScore": 0.0,
       "bioWhy": "-",
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "wevity-44604b2113",
-      "cat": "공모전",
-      "kind": "apply",
-      "isBio": false,
-      "essential": false,
-      "always": false,
-      "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!",
-      "host": "모두출판",
-      "start": "2026-12-08",
-      "end": "2027-01-04",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112768",
-      "trust": "caution",
-      "grades": [
-        1,
-        2,
-        3,
-        4,
-        "휴학"
-      ],
-      "tags": [],
-      "note": "위비티 공고 원문",
-      "source": "wevity",
-      "bioScore": 0.0,
-      "bioWhy": "-",
-      "firstSeen": "2026-12-10"
+      "firstSeen": "2026-12-21"
     }
   ],
   "certs": [
@@ -3657,7 +3657,7 @@
       ]
     }
   },
-  "updatedAt": "2026-12-27T06:36:51+09:00",
+  "updatedAt": "2026-12-28T07:04:03+09:00",
   "sources": {
     "linkareer": {
       "status": "ok",
