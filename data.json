@@ -1304,6 +1304,33 @@
       "firstSeen": "2027-01-01"
     },
     {
+      "id": "linkareer-9327f4d55a",
+      "cat": "공모전",
+      "kind": "apply",
+      "isBio": false,
+      "essential": false,
+      "always": false,
+      "title": "목업 말고 실제 이체까지! 금융 AI 해커톤 참가자 모집 [Bank in Terminal]",
+      "host": "(주)스위그",
+      "start": "2027-01-02",
+      "end": "2027-01-10",
+      "url": "https://linkareer.com/activity/374975",
+      "trust": "caution",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        "휴학"
+      ],
+      "tags": [],
+      "note": "링커리어 공고 원문",
+      "source": "linkareer",
+      "bioScore": 0.0,
+      "bioWhy": "-",
+      "firstSeen": "2027-01-02"
+    },
+    {
       "id": "linkareer-13dc342d5c",
       "cat": "공모전",
       "kind": "apply",
@@ -1817,33 +1844,6 @@
       "firstSeen": "2026-12-31"
     },
     {
-      "id": "linkareer-8f5aa7960b",
-      "cat": "공모전",
-      "kind": "apply",
-      "isBio": false,
-      "essential": false,
-      "always": false,
-      "title": "누수몬스터 누수 이야기 공모전",
-      "host": "누수몬스터",
-      "start": "2026-12-30",
-      "end": "2027-01-12",
-      "url": "https://linkareer.com/activity/374668",
-      "trust": "caution",
-      "grades": [
-        1,
-        2,
-        3,
-        4,
-        "휴학"
-      ],
-      "tags": [],
-      "note": "링커리어 공고 원문",
-      "source": "linkareer",
-      "bioScore": 0.0,
-      "bioWhy": "-",
-      "firstSeen": "2026-12-31"
-    },
-    {
       "id": "linkareer-aa498029be",
       "cat": "대외활동",
       "kind": "apply",
@@ -2033,6 +2033,33 @@
       "firstSeen": "2026-12-27"
     },
     {
+      "id": "linkareer-2c551b311b",
+      "cat": "교육",
+      "kind": "apply",
+      "isBio": false,
+      "essential": false,
+      "always": false,
+      "title": "현대차그룹 대학생 교육봉사단, 현대점프스쿨 14기 장학샘 모집(~01/11)",
+      "host": "사단법인 점프",
+      "start": "2026-12-31",
+      "end": "2027-01-11",
+      "url": "https://linkareer.com/activity/374366",
+      "trust": "caution",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        "휴학"
+      ],
+      "tags": [],
+      "note": "링커리어 공고 원문",
+      "source": "linkareer",
+      "bioScore": 0.0,
+      "bioWhy": "-",
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "linkareer-6ddb4fc03d",
       "cat": "대외활동",
       "kind": "apply",
@@ -2060,44 +2087,17 @@
       "firstSeen": "2026-12-28"
     },
     {
-      "id": "linkareer-64f323f6d6",
+      "id": "linkareer-16fb36ded1",
       "cat": "대외활동",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "나를 브랜딩 하라! 팀 화이트 32기 모집 (~1/10)",
-      "host": "한국소비자포럼",
+      "title": "크라운제과 서포터즈 14기 모집",
+      "host": "크라운제과",
       "start": "2026-12-28",
-      "end": "2027-01-10",
-      "url": "https://linkareer.com/activity/360076",
-      "trust": "caution",
-      "grades": [
-        1,
-        2,
-        3,
-        4,
-        "휴학"
-      ],
-      "tags": [],
-      "note": "링커리어 공고 원문",
-      "source": "linkareer",
-      "bioScore": 0.0,
-      "bioWhy": "-",
-      "firstSeen": "2026-12-29"
-    },
-    {
-      "id": "linkareer-2c551b311b",
-      "cat": "교육",
-      "kind": "apply",
-      "isBio": false,
-      "essential": false,
-      "always": false,
-      "title": "현대차그룹 대학생 교육봉사단, 현대점프스쿨 14기 장학샘 모집(~01/11)",
-      "host": "사단법인 점프",
-      "start": "2026-12-31",
-      "end": "2027-01-11",
-      "url": "https://linkareer.com/activity/374366",
+      "end": "2027-01-07",
+      "url": "https://linkareer.com/activity/373259",
       "trust": "caution",
       "grades": [
         1,
@@ -2141,17 +2141,17 @@
       "firstSeen": "2026-12-31"
     },
     {
-      "id": "linkareer-16fb36ded1",
+      "id": "linkareer-64f323f6d6",
       "cat": "대외활동",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "크라운제과 서포터즈 14기 모집",
-      "host": "크라운제과",
+      "title": "나를 브랜딩 하라! 팀 화이트 32기 모집 (~1/10)",
+      "host": "한국소비자포럼",
       "start": "2026-12-28",
-      "end": "2027-01-07",
-      "url": "https://linkareer.com/activity/373259",
+      "end": "2027-01-10",
+      "url": "https://linkareer.com/activity/360076",
       "trust": "caution",
       "grades": [
         1,
@@ -2165,7 +2165,7 @@
       "source": "linkareer",
       "bioScore": 0.0,
       "bioWhy": "-",
-      "firstSeen": "2027-01-01"
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "thinkyou-497ee566f7",
@@ -2355,6 +2355,33 @@
       "bioScore": 0.0,
       "bioWhy": "-",
       "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "thinkyou-f3848b7cf2",
+      "cat": "공모전",
+      "kind": "apply",
+      "isBio": false,
+      "essential": false,
+      "always": false,
+      "title": "누수몬스터 누수 이야기 공모전",
+      "host": "누수몬스터 · 접수기간 2026-12-29 ~ 2027",
+      "start": "2026-12-29",
+      "end": "2027-01-12",
+      "url": "https://www.thinkyou.co.kr/contest/68763/",
+      "trust": "caution",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        "휴학"
+      ],
+      "tags": [],
+      "note": "씽유 공고 원문",
+      "source": "thinkyou",
+      "bioScore": 0.0,
+      "bioWhy": "-",
+      "firstSeen": "2027-01-02"
     },
     {
       "id": "thinkyou-4bb096140f",
@@ -2843,6 +2870,33 @@
       "firstSeen": "2027-01-01"
     },
     {
+      "id": "wevity-f55a75acfb",
+      "cat": "공모전",
+      "kind": "apply",
+      "isBio": false,
+      "essential": false,
+      "always": false,
+      "title": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전",
+      "host": "(주)아캐인 / 비비드(VIVID)",
+      "start": "2026-12-21",
+      "end": "2027-01-11",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113058",
+      "trust": "caution",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        "휴학"
+      ],
+      "tags": [],
+      "note": "위비티 공고 원문",
+      "source": "wevity",
+      "bioScore": 0.0,
+      "bioWhy": "-",
+      "firstSeen": "2026-12-24"
+    },
+    {
       "id": "wevity-9e31f8e3d5",
       "cat": "공모전",
       "kind": "apply",
@@ -2868,6 +2922,33 @@
       "bioScore": 0.0,
       "bioWhy": "-",
       "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "wevity-fe66980ee6",
+      "cat": "공모전",
+      "kind": "apply",
+      "isBio": false,
+      "essential": false,
+      "always": false,
+      "title": "대성 AI영상광고 공모전",
+      "host": "대성쎌틱에너시스 × 대성히트에너시스 / 매경미디어, 브",
+      "start": "2026-12-21",
+      "end": "2027-01-17",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113011",
+      "trust": "caution",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        "휴학"
+      ],
+      "tags": [],
+      "note": "위비티 공고 원문",
+      "source": "wevity",
+      "bioScore": 0.0,
+      "bioWhy": "-",
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "wevity-86d38fc86c",
@@ -2897,33 +2978,6 @@
       "firstSeen": "2026-11-18"
     },
     {
-      "id": "wevity-f55a75acfb",
-      "cat": "공모전",
-      "kind": "apply",
-      "isBio": false,
-      "essential": false,
-      "always": false,
-      "title": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전",
-      "host": "(주)아캐인 / 비비드(VIVID)",
-      "start": "2026-12-21",
-      "end": "2027-01-11",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113058",
-      "trust": "caution",
-      "grades": [
-        1,
-        2,
-        3,
-        4,
-        "휴학"
-      ],
-      "tags": [],
-      "note": "위비티 공고 원문",
-      "source": "wevity",
-      "bioScore": 0.0,
-      "bioWhy": "-",
-      "firstSeen": "2026-12-24"
-    },
-    {
       "id": "wevity-8b302d10bb",
       "cat": "공모전",
       "kind": "apply",
@@ -2949,33 +3003,6 @@
       "bioScore": 0.0,
       "bioWhy": "-",
       "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "wevity-fe66980ee6",
-      "cat": "공모전",
-      "kind": "apply",
-      "isBio": false,
-      "essential": false,
-      "always": false,
-      "title": "대성 AI영상광고 공모전",
-      "host": "대성쎌틱에너시스 × 대성히트에너시스 / 매경미디어, 브",
-      "start": "2026-12-21",
-      "end": "2027-01-17",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113011",
-      "trust": "caution",
-      "grades": [
-        1,
-        2,
-        3,
-        4,
-        "휴학"
-      ],
-      "tags": [],
-      "note": "위비티 공고 원문",
-      "source": "wevity",
-      "bioScore": 0.0,
-      "bioWhy": "-",
-      "firstSeen": "2026-12-30"
     },
     {
       "id": "wevity-30ffc18052",
@@ -3248,17 +3275,17 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "wevity-44604b2113",
+      "id": "wevity-4d9e0d194b",
       "cat": "공모전",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!",
-      "host": "모두출판",
-      "start": "2026-12-08",
-      "end": "2027-01-04",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112768",
+      "title": "2026 미미홈 꾸미기 콘테스트 (미미홈꾸)",
+      "host": "(주)미미월드",
+      "start": "2026-11-01",
+      "end": "2027-01-31",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112034",
       "trust": "caution",
       "grades": [
         1,
@@ -3272,7 +3299,7 @@
       "source": "wevity",
       "bioScore": 0.0,
       "bioWhy": "-",
-      "firstSeen": "2026-12-10"
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "wevity-9410b6a0ae",
@@ -3302,6 +3329,33 @@
       "firstSeen": "2027-01-01"
     },
     {
+      "id": "wevity-f61437110d",
+      "cat": "공모전",
+      "kind": "apply",
+      "isBio": false,
+      "essential": false,
+      "always": false,
+      "title": "2027 협성장학생 선발",
+      "host": "(재)협성문화재단",
+      "start": "2026-12-14",
+      "end": "2027-01-04",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112523",
+      "trust": "verified",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        "휴학"
+      ],
+      "tags": [],
+      "note": "위비티 공고 원문",
+      "source": "wevity",
+      "bioScore": 0.0,
+      "bioWhy": "-",
+      "firstSeen": "2026-12-31"
+    },
+    {
       "id": "wevity-9e4c35b0cd",
       "cat": "공모전",
       "kind": "apply",
@@ -3327,33 +3381,6 @@
       "bioScore": 0.0,
       "bioWhy": "-",
       "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "wevity-4d9e0d194b",
-      "cat": "공모전",
-      "kind": "apply",
-      "isBio": false,
-      "essential": false,
-      "always": false,
-      "title": "2026 미미홈 꾸미기 콘테스트 (미미홈꾸)",
-      "host": "(주)미미월드",
-      "start": "2026-11-01",
-      "end": "2027-01-31",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112034",
-      "trust": "caution",
-      "grades": [
-        1,
-        2,
-        3,
-        4,
-        "휴학"
-      ],
-      "tags": [],
-      "note": "위비티 공고 원문",
-      "source": "wevity",
-      "bioScore": 0.0,
-      "bioWhy": "-",
-      "firstSeen": "2026-12-01"
     },
     {
       "id": "wevity-667282ce94",
@@ -3383,18 +3410,18 @@
       "firstSeen": "2026-12-25"
     },
     {
-      "id": "wevity-f61437110d",
+      "id": "wevity-44604b2113",
       "cat": "공모전",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "2027 협성장학생 선발",
-      "host": "(재)협성문화재단",
-      "start": "2026-12-14",
+      "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!",
+      "host": "모두출판",
+      "start": "2026-12-08",
       "end": "2027-01-04",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112523",
-      "trust": "verified",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112768",
+      "trust": "caution",
       "grades": [
         1,
         2,
@@ -3407,7 +3434,7 @@
       "source": "wevity",
       "bioScore": 0.0,
       "bioWhy": "-",
-      "firstSeen": "2026-12-31"
+      "firstSeen": "2026-12-10"
     },
     {
       "id": "wevity-861de5c2f2",
@@ -3464,17 +3491,17 @@
       "firstSeen": "2026-12-31"
     },
     {
-      "id": "wevity-d4d78426c6",
+      "id": "wevity-aac56cf996",
       "cat": "공모전",
       "kind": "apply",
       "isBio": false,
       "essential": false,
       "always": false,
-      "title": "[광주 신세계안과] 제48회 빛창공모전 봄편 공모",
-      "host": "신세계안과",
+      "title": "제1회 AI 아트시티 경연",
+      "host": "AI 아트시티 (개인 운영)",
       "start": "2027-01-01",
-      "end": "2027-02-10",
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113187",
+      "end": "2027-02-28",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113191",
       "trust": "caution",
       "grades": [
         1,
@@ -3488,7 +3515,7 @@
       "source": "wevity",
       "bioScore": 0.0,
       "bioWhy": "-",
-      "firstSeen": "2027-01-01"
+      "firstSeen": "2027-01-02"
     }
   ],
   "certs": [
@@ -3738,7 +3765,7 @@
       ]
     }
   },
-  "updatedAt": "2027-01-01T08:20:57+09:00",
+  "updatedAt": "2027-01-02T08:28:03+09:00",
   "sources": {
     "linkareer": {
       "status": "ok",
